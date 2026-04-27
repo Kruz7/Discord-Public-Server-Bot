@@ -1,0 +1,14 @@
+{
+  "name": "custombotv1",
+  "version": "1.0.0",
+  "description": "Professional Discord Bot with embed-based systems",
+  "main": "index.js",
+  "scripts": {
+    "start": "node index.js",
+    "deploy": "node deploy-commands.js"
+  },
+  "dependencies": {
+    "discord.js": "^14.14.1",
+    "dotenv": "^16.4.5"
+  }
+}
